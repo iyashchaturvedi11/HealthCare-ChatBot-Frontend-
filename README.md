@@ -1,4 +1,4 @@
-# 🩺 HealthCare ChatBot
+ HealthCare ChatBot
 
 An intelligent Flask-based healthcare chatbot that predicts possible diseases based on user symptoms using Machine Learning. It guides users through a conversational flow and provides precautions and descriptions for the predicted condition.
 
@@ -30,51 +30,4 @@ An intelligent Flask-based healthcare chatbot that predicts possible diseases ba
 - **Frontend**: HTML + Jinja2 templates
 - **Others**: difflib, re (for symptom extraction)
 
----
-
-## 📁 Project Structure
-
-HealthCare-ChatBot/
-├── app.py                      # Main Flask application
-├── Data/
-│   ├── Training.csv
-│   └── Testing.csv
-├── MasterData/
-│   ├── symptom_Description.csv
-│   ├── symptom_severity.csv
-│   └── symptom_precaution.csv
-├── templates/
-│   └── index.html              # Frontend template
-├── static/                     # (Optional) CSS/JS files
-├── requirements.txt
-└── README.md
-
-
----
-
-## 🚀 Installation & Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/yourusername/HealthCare-ChatBot.git
-cd HealthCare-ChatBot
-
-📊 Dataset
-The model is trained on a Disease Prediction Dataset containing:
-
-132 symptoms
-41 possible diseases
-Training and Testing CSV files
-Symptom descriptions, severity levels, and precautions
-
-Note: Make sure all CSV files are placed in the correct folders (Data/ and MasterData/).
-
-🔧 How It Works
-
-User Onboarding: Collects basic information (name, age, gender)
-Symptom Input: User describes symptoms in natural language
-Symptom Extraction: Uses synonym mapping + fuzzy matching
-Initial Prediction: Random Forest model predicts possible disease
-Guided Questions: Asks about additional related symptoms (up to 8)
-Final Diagnosis: Shows disease name, confidence, description & precautions
+-----
